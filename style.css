@@ -1,4 +1,5 @@
 :root {
+  /* Variabile de culoare pentru tema aplicatiei. */
   color-scheme: light;
   --bg: #f5f7fb;
   --card: #ffffff;
@@ -10,12 +11,14 @@
 }
 
 * {
+  /* Reset simplu pentru spatii si box model. */
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
 body {
+  /* Stiluri globale pentru font si fundal. */
   font-family: "Segoe UI", Roboto, Arial, sans-serif;
   background: var(--bg);
   color: var(--text);
@@ -23,11 +26,13 @@ body {
 }
 
 .container {
+  /* Limiteaza latimea continutului si il centreaza. */
   width: min(1100px, 92%);
   margin: 0 auto;
 }
 
 .site-header {
+  /* Antet cu gradient si umbra discreta. */
   background: linear-gradient(135deg, #2740cc, #4f7cff);
   color: #fff;
   padding: 40px 0;
@@ -45,6 +50,7 @@ body {
 
 .filters,
 .results {
+  /* Carduri pentru zonele principale. */
   background: var(--card);
   padding: 24px;
   border-radius: 16px;
@@ -58,6 +64,7 @@ body {
 }
 
 .filters-form {
+  /* Layout flex pentru campurile de filtrare. */
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
@@ -92,12 +99,14 @@ body {
 }
 
 .actions {
+  /* Grup de butoane aliniate pe flex. */
   display: flex;
   gap: 10px;
   flex: 1 1 220px;
 }
 
 .btn {
+  /* Stil de baza pentru butoane. */
   border: none;
   border-radius: 10px;
   padding: 10px 18px;
@@ -129,6 +138,7 @@ body {
 }
 
 .upload {
+  /* Zona de upload afisata sub formular. */
   margin-top: 16px;
   display: flex;
   align-items: center;
@@ -142,6 +152,7 @@ body {
 }
 
 .table-wrap {
+  /* Permite scroll orizontal pe ecrane mici. */
   overflow-x: auto;
 }
 
@@ -165,6 +176,7 @@ th {
 }
 
 .no-results {
+  /* Mesajul pentru situatie fara rezultate. */
   margin-top: 16px;
   color: #b03a3a;
   font-weight: 600;
@@ -172,6 +184,7 @@ th {
 }
 
 @media (max-width: 768px) {
+  /* Ajustari pentru ecrane mici. */
   .actions {
     width: 100%;
   }
@@ -180,4 +193,3 @@ th {
     min-width: 480px;
   }
 }
-

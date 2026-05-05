@@ -14,3 +14,11 @@ Deschide `index.html` in browser (Chrome/Firefox). Nu este necesar server.
 - Incarcare fisier JSON local (`employees.json` pentru test)
 - Interfata responsive cu Flexbox
 
+## Testare automata (Puppeteer)
+
+Instaleaza dependintele si ruleaza testul:
+
+```powershell
+npm install
+npm test
+```

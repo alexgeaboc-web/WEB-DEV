@@ -1,0 +1,27 @@
+@startuml
+start
+:Deschide aplicatia;
+:Incarca date implicite;
+:Afiseaza rezultate;
+
+if (Utilizator incarca JSON?) then (da)
+  :Citeste fisier JSON;
+  if (Format valid?) then (da)
+    :Inlocuieste datele;
+    :Regenereaza lista de pozitii;
+  else (nu)
+    :Afiseaza mesaj eroare;
+  endif
+endif
+
+:Completeaza filtre;
+:Aplica filtre (nume, pozitie, 6+ luni);
+:Afiseaza rezultate;
+
+if (Reset?) then (da)
+  :Reseteaza filtre;
+  :Afiseaza rezultate;
+endif
+stop
+@enduml
+

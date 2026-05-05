@@ -1,0 +1,26 @@
+@startuml
+left to right direction
+actor "Utilizator" as User
+
+rectangle "Aplicatie Filtrare Inregistrari" {
+  usecase "Cauta dupa nume/prenume" as UC1
+  usecase "Filtreaza dupa pozitie" as UC2
+  usecase "Filtreaza angajati 6+ luni" as UC3
+  usecase "Reseteaza filtre" as UC4
+  usecase "Incarca fisier JSON" as UC5
+  usecase "Vizualizeaza rezultate" as UC6
+}
+
+User --> UC1
+User --> UC2
+User --> UC3
+User --> UC4
+User --> UC5
+User --> UC6
+
+UC1 --> UC6
+UC2 --> UC6
+UC3 --> UC6
+UC5 --> UC6
+@enduml
+

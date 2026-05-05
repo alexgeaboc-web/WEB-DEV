@@ -1,0 +1,21 @@
+@startuml
+actor Utilizator
+participant "UI (index.html)" as UI
+participant "App (app.js)" as App
+participant "FileReader" as FR
+
+Utilizator -> UI : Introduce filtre
+UI -> App : applyAllFilters()
+App -> App : searchByName()
+App -> App : filterByPosition()
+App -> App : filterBySixMonths()
+App -> UI : renderResults()
+
+Utilizator -> UI : Incarca fisier JSON
+UI -> FR : readAsText(file)
+FR -> App : onload(data)
+App -> App : parse JSON
+App -> UI : populatePositions()
+App -> UI : renderResults()
+@enduml
+

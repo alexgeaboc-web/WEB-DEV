@@ -1,0 +1,13 @@
+{
+  "name": "web-dev-filtrare-inregistrari",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated test for the Filtrarea Inregistrarilor project.",
+  "scripts": {
+    "test": "node tests/puppeteer-test.js"
+  },
+  "devDependencies": {
+    "puppeteer": "^23.11.1"
+  }
+}
+
